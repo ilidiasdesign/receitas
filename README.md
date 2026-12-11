@@ -1,2 +1,2 @@
-# Livro de Receitas  da Ilídia
+# Livro de Receitas da Ilídia
 
