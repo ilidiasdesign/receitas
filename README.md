@@ -1,5 +1,5 @@
 # Livro de Receitas da Ilídia
-Receitas de Natal.
+Receitas feitas com carinho.
 
 
 ## Índice
